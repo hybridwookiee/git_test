@@ -1,0 +1,69 @@
+:root {
+  --ink: #0b0d0c;
+  --ink-2: #141816;
+  --steel: #1c221f;
+  --mist: #a7aea8;
+  --chalk: #e8e6e1;
+  --lime: #d4ff3f;
+  --lime-deep: #a8d600;
+  --warn: #ff6b3d;
+  --font-brand: 'Bebas Neue', Impact, sans-serif;
+  --font-body: 'Outfit', sans-serif;
+  --font-mono: 'Space Mono', ui-monospace, monospace;
+  --pad: clamp(1.1rem, 4vw, 2rem);
+  --nav-h: 4.25rem;
+  color: var(--chalk);
+  background: var(--ink);
+  font-family: var(--font-body);
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html,
+body,
+#root {
+  min-height: 100%;
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+  background:
+    radial-gradient(1200px 700px at 50% -10%, rgba(212, 255, 63, 0.12), transparent 55%),
+    radial-gradient(900px 500px at 100% 20%, rgba(255, 107, 61, 0.08), transparent 50%),
+    linear-gradient(180deg, #101412 0%, var(--ink) 45%, #080a09 100%);
+  color: var(--chalk);
+}
+
+button {
+  font: inherit;
+  color: inherit;
+  cursor: pointer;
+  border: none;
+  background: none;
+}
+
+button:disabled {
+  opacity: 0.45;
+  cursor: not-allowed;
+}
+
+ul,
+ol {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+h1,
+h2,
+p {
+  margin: 0;
+}
