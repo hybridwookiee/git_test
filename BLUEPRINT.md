@@ -10,17 +10,14 @@ A phone prototype was built in this branch before this document existed. Treat t
 
 **Question:** What are we actually making?
 
-**Answer:** A club-owned live radio station, sold as a **match-day kit + club frequency**.
+**Answer:** Two things we sell as one offer.
 
-A sporting club gets a small, semi-pro bag (mics, headphones, mixer) that plugs into a phone. Trusted callers sound like a footy wireless, not a speakerphone in the wind. Members listen in real time — in the car, on the couch, interstate, or standing on the opposite wing.
+1. **A casting kit** to the club — mixer, mics, **three** headphones (two callers + one for a player interview).
+2. **An app** — the club creates its casting account; anyone who cares about that club downloads Clubcast, **taps the club, and listens**.
 
-The inspiration is a SEN-style call brought down to everyday club members: two voices, headphones on, bounce-by-bounce, without a broadcast van.
+The kit is the SEN desk. The app is the dial. Members never see the mixer. Callers never need a second app.
 
-It is not a social network, not a podcast host first, and not a replacement for TV rights. It is **the club’s voice on match day**.
-
-**Working one-liner:** *SEN in a bag. Your club on the dial.*
-
-**What we sell:** hardware that makes the call sound like radio, plus software that makes the club a station. Neither half is enough on its own.
+**Working one-liner:** *Buy the bag. Tap your club. Hear the call.*
 
 ---
 
@@ -34,7 +31,26 @@ Three roles, in order of whose problem we solve first:
 | **Member / parent / player overseas** | Hear *their* club, not a generic stream | Connection when they cannot attend |
 | **Club admin** | Give the club a station, control who can go live | Retention, reach, a bit of pride |
 
-The paying customer is almost certainly the **club** (or a league/association that rolls it out to clubs). The daily user is the **member**. The critical user on Saturday is the **caller**.
+The paying customer is the **club** (they buy the kit). The daily user is the **listener** (free app, tap the club). The Saturday operator is the **caller**.
+
+---
+
+## How the product is supposed to work
+
+This is the loop we should design to, nothing more clever.
+
+**Club (once)**  
+Buys the casting kit. Opens Clubcast → **Create club** (name, sport, colours, who can go live). That is the club’s casting account. One station per club.
+
+**Callers (Saturday)**  
+Unpack the bag. Two commentators on mics 1–2 and headphones 1–2. Channel 3 + headphone 3 stay muted until they grab a player. USB into the club phone. **Go live.**
+
+**Members (anytime a show is on)**  
+Download Clubcast. Find *their* club (search, invite link, or “clubs near me”). **Tap it.** Audio starts. Same as picking a station, not joining a Zoom.
+
+If the club is not on air, the app says so — next game, last call, “we’ll be live Saturday 2pm.” Push when they go live, if the listener has that club saved.
+
+One app, two faces: **Studio** (club login) and **Listen** (everyone else). Do not ship two apps.
 
 **Open:** Are we selling to individual clubs, to associations (e.g. a netball association with 40 clubs), or to a stats/club-ops product that already has those clubs?
 
@@ -54,7 +70,7 @@ Clubcast wins if Saturday afternoon audio from Court 1 or the far wing is easier
 
 **Question:** Boss wants to sell headphones, mics, and a mixer; the phone is the transmitter to club members. Is that the product?
 
-**Answer: yes — that is a stronger product than an app.** A SEN footy cast is theatre: two voices, cans on, a desk, a producer-ish ritual. Clubs cannot buy the van. They *can* buy a Pelican case and a station.
+**Answer: yes — and the sellable unit is now specific.** Club buys a bag: mixer, mics, **three headphones**. Members do not buy anything except the free download. They tap the club’s cast and listen.
 
 Split Clubcast into two jobs or the business gets confused:
 
@@ -94,15 +110,7 @@ Altitude: **simple / semi-pro**, not a broadcast truck and not a $40 desktop mic
 
 **Club kit (the SKU the boss is picturing)**
 
-- 2 × dynamic handhelds (dynamics ignore wind better than condensers)
-- 2 × foam windshields + cheap furries for the hill
-- 2 × closed-back headphones
-- 1 × small **USB mixer** (2–4 channels, headphone outs, simple levels) — think RodeCaster Mini / Zoom PodTrak-class, not a 16-bus desk
-- Clamps or a tiny table stand so it sits on a chilly bin
-- USB-C cable + Lightning reality (dongle or USB-C iPhone)
-- Battery brick (the phone is the transmitter; it will die in Q4)
-- Laminated 4-photo setup card
-- Case that survives a wet boot
+Same shape as below — two dynamics, two cans, USB mixer, case — but **do not spec Shure and RØDECaster for a normal club**. The money-smart build is **~$650–800** (P4 + three XM8500s + three budget cans + existing USB-C phone). Detail under “Optimal devices when the club is broke.”
 
 **Pocket (prove the software)** — one dynamic mic into the phone, Clubcast app, no mixer. Use this for the first test calls. Do not lead the sales story with it.
 
@@ -147,7 +155,7 @@ Wireless mics can come later (into the mixer, not into the phone). Do not start 
 
 #### Recommended SKU: “Club desk”
 
-Hero mixer: **Zoom PodTrak P4** (or equivalent class). It is the rare box that matches club life:
+The P4 is the right mixer for this SKU because it already has **four XLRs and four headphone jacks**. Three cans is not a special order; channel 3 is the interview channel, taped **GUEST**, muted until a player sits down.
 
 - Runs on **AA batteries** (or a USB power bank on its *power* port)
 - **Two USB-C ports** — one data to the phone, one power. Phone is not trying to feed the mixer
@@ -162,7 +170,7 @@ Tape over the jingle pads. Club songs are a licensing trap. Leave phantom power 
 
 #### Optimal devices when the club is broke
 
-Most clubs are cash-tight. Optimal does **not** mean SM58s and a RØDECaster. It means: spend once on the one box you cannot fake (a battery USB mixer with two headphone jacks), cheap-out everywhere listeners will not hear, and **do not buy a phone**.
+Most clubs are cash-tight. Optimal does **not** mean SM58s and a RØDECaster. It means: spend once on the one box you cannot fake (a battery USB mixer with **three** headphone jacks), cheap-out everywhere listeners will not hear, and **do not buy a phone**.
 
 Ask the secretary before ordering anything. Many clubs already have dynamics in the PA cupboard from Friday bands, plus a USB-C Android in someone’s pocket. The real optimal kit is often **P4 + borrow the mics + existing phone**.
 
@@ -170,7 +178,7 @@ Ask the secretary before ordering anything. Many clubs already have dynamics in 
 
 | Spend | Pinch | Skip until it hurts |
 | --- | --- | --- |
-| Mixer that is battery + 2× headphones + USB class-compliant | Mic brand | Wireless, RØDECaster, extra phone |
+| Mixer that is battery + 3× headphones + USB class-compliant | Mic brand | Wireless, RØDECaster, extra phone |
 | Real USB **data** cable | Headphone brand | Condensers, phantom, jingle pads |
 | Foam / cheap furries | Stands (handheld works) | Custom foam case |
 | Power bank on the phone | Bunnings toolbox as the case | Lightning dongles if they already have USB-C |
@@ -190,27 +198,27 @@ Use this if nobody has listened yet.
 
 No mixer. Second person shares the mic. Sounds like a call, not SEN. Fine for a parents’ trial. Do not sell this as the product.
 
-**2. The money-smart two-person desk (~$550–700) — this is the optimal SKU**
+**2. The money-smart club kit (~$650–800) — this is the SKU we sell**
 
-This is the kit a tight committee can pass.
+Three headphones is the product, not an accessory. Two callers + a player who can hear the question and talk back without grabbing someone’s cans.
 
 | Piece | Buy | ~AUD |
 | --- | --- | --- |
 | Mixer | **Zoom PodTrak P4** | 270–310 |
-| Mics | **2× Behringer XM8500** (SM58-shaped dynamics) | 90 |
-| Cans | 2× closed-back budget (Superlux / OneOdio / sale ATH-M20x) | 60–140 |
-| XLR | 2× short 3 m leads | 30 |
-| Wind | Foam + $10 furry each | 30 |
+| Mics | **3× Behringer XM8500** (two callers, one interview) | 135 |
+| Cans | **3×** closed-back budget | 90–180 |
+| XLR | 3× short 3 m leads | 45 |
+| Wind | Foam + furry ×3 (interview mic especially) | 45 |
 | Power | Spare AAs; power bank if they lack one | 0–40 |
 | Cable | USB-C **data** (not charge-only) | 15 |
 | Clamp + toolbox | Phone clamp, cheap hard case | 40–60 |
-| **Total** | Phone not included | **~$550–700** |
+| **Total** | Phone not included — club USB-C phone | **~$650–800** |
 
-Do **not** buy Shure on day one. On a phone speaker in a Camry, XM8500 vs PGA58 is not why members leave. They leave if the phone dies or the link is flaky. The P4 is already the cheap mixer that works on the hill; cheaper no-name USB mixers fail on battery, iOS, or a second headphone jack.
+Tape the mixer: **CALL 1 / CALL 2 / INTERVIEW**. Interview fader stays down until a player is on. They do not need a fourth person as producer.
 
-Upgrade later, only if the station has listeners: swap the XM8500s for PGA58 (~$130 each) or SM58. Same cables, same mixer.
+Do **not** buy Shure on day one. Upgrade mics later if the station has listeners. Same mixer, same three headphone jacks.
 
-**3. Association / shared bag (~$550–700 once)**
+**3. Association / shared bag (~$650–800 once)**
 
 If even $600 is a fight, **one kit per cluster of clubs**. The league owns it; Saturday roster like the defibrillator. That is often the real optimal for country leagues.
 
@@ -239,7 +247,7 @@ Top-down, two club members, folding table or the bench in the box:
               cans 1                      cans 2
                  \                         /
                   \     [ MIXER P4 ]      /
-                   \    ch1    ch2       /
+                   \  1     2    3=guest /
                     \     USB-C data    /
                      \        │        /
                       \   [ PHONE ]   /
@@ -247,6 +255,9 @@ Top-down, two club members, folding table or the bench in the box:
                         \  ON AIR    /
                          \    │     /
                       [ power bank ]
+
+   Spare mic 3 + cans 3 sit on the table, fader 3 down,
+   until a player sits in for 60 seconds.
 ```
 
 Signal path (this is the whole system):
@@ -255,8 +266,10 @@ Signal path (this is the whole system):
 flowchart LR
   m1[Dynamic mic A] --> mix[USB mixer]
   m2[Dynamic mic B] --> mix
+  m3[Interview mic] --> mix
   mix --> hp1[Cans A]
   mix --> hp2[Cans B]
+  mix --> hp3[Cans guest]
   mix -->|"USB-C data"| phone[Club phone]
   bank[Power bank] --> phone
   aas[AA / USB power] --> mix
@@ -269,12 +282,12 @@ Members’ Bluetooth is **after** Clubcast. It never touches the desk.
 #### Match-day checklist (laminate this in the lid)
 
 1. Table up. Case open. **Phantom off.**
-2. Mic A → mixer 1, mic B → mixer 2. Cans into HP 1 and 2.
+2. Mic A → 1, mic B → 2, interview mic → 3 (fader **down**). Cans 1, 2, 3.
 3. Mixer on (batteries). Gains at the tape marks from last week.
 4. USB **data** cable mixer → club phone. Power bank into the phone.
 5. Open Clubcast. Input = **USB / headset** (the mixer), not the built-in mic.
 6. Count 1–2–3 in each mic. If it clips, turn that gain down on the mixer, not in the phone.
-7. **Go live.** Put the phone down. Call the game. Mute is the mixer button with your name on it.
+7. **Go live.** Put the phone down. Call the game. When a player sits in: cans 3 on, fader 3 up, then back down.
 8. Siren → **End show.** Unplug. Same foam holes in the case.
 
 Two people: one can be talking while the other eyes the mixer meters. Neither is pairing anything.
@@ -292,10 +305,10 @@ Two people: one can be talking while the other eyes the mixer meters. Neither is
 
 ## Core loop (MVP)
 
-1. Club exists as a **station** (name, sport, colours, who may broadcast).
-2. Presenters set up the **kit** (or a single phone mic) and **go live**.
-3. Members **tune in**, including in the car over Bluetooth, and see who is on air plus a simple scoreline/notes field.
-4. Show **ends**; station returns to sign-off.
+1. Club creates a **casting account** in the app (station).
+2. Presenters unpack the kit, USB into the club phone, **Go live**.
+3. Members open the same app, **tap that club**, listen (car Bluetooth on their phone is fine).
+4. Show **ends**; station shows next game / last call.
 
 Everything else hangs off that loop. If it is not delightful on a windy oval with average 4G, the product is not real.
 
@@ -323,11 +336,13 @@ The magic is live. The value that makes a club pay is often “Nan missed the ga
 
 ### 3. Who can listen — public or members only?
 
-**Recommend: members-only by default, with an optional public link.**
+**Recommend: tap-to-listen like a radio station; lock only when the club needs it.**
 
-A public stream is simpler and better for reach. It is also how you accidentally broadcast a 12s game to the open web. Grassroots clubs will want a gate: join code, member list, or “link the club already has.”
+The product as described is: download the app, tap *your* club, hear the call. That is the SEN habit. A membership database in front of every stream will kill it.
 
-The prototype guessed **public listen + PIN to broadcast**. That is fine for a demo. It is the wrong default for junior sport.
+Still give the club a switch: **Open** vs **Followers only** vs **Join code** — default Open for seniors, default locked for juniors.
+
+The prototype guessed public listen + PIN to broadcast. Club account to go live, tap to listen, is the right split.
 
 ### 4. Who can go live?
 
@@ -383,11 +398,12 @@ The language (“sporting clubs,” “the hill,” “rooms”) and likely Stat
 
 **Recommend: club-first, not consumer-social.**
 
-Sign-in should be “I’m with Northbridge Magpies,” not “create a Clubcast influencer profile.” Presenters are people the secretary already knows. Members might enter via:
+Sign-in should be “I’m with Northbridge Magpies,” not “create a Clubcast influencer profile.”
 
-- invite link / join code
-- phone + club PIN
-- existing club membership login, if a parent product has one
+- **Club account:** secretary / presenter creates the station, invites who may Go live.
+- **Listener:** download, find the club, tap, listen. Saving the club is how they get “we’re live” later.
+
+Do not make listeners create a club to hear a game. Do not make callers use a different app than members.
 
 **Open:** Do we inherit identity from StatsMapp / an association CMS, or is Clubcast standalone?
 
@@ -399,11 +415,11 @@ A radio station nobody knows is on air is a tree falling in the forest. SMS or p
 
 ### 12. Money
 
-**Recommend: kit (once) + club subscription (season), not ads in v1.**
+**Recommend: sell the kit to the club; the listener app is free.**
 
-Ads require inventory, moderation (no gambling ads on a 14s game), and sales. Charge the club a seasonal fee for the station; sell or bundle the match-day bag as the “we’re a real wireless now” purchase.
+A seasonal station fee can sit on top once it is worth billing. Do not put ads on a 14s game in v1. The bag is the purchase the committee understands.
 
-**Open:** Price band for the kit, whether the first clubs get kits at cost, and whether recording storage is a paid tier.
+**Open:** Does the kit price include the first season of the club account, or is the app always free and we only sell hardware?
 
 ---
 
@@ -430,16 +446,10 @@ These are the ones that change the build if answered differently. Please treat t
 
 ### MVP (one season, one loop)
 
-- Create / join a club station
-- Presenter roster (or a stronger stand-in than a shared PIN)
-- Go live from phone **or USB mixer program feed**, mute, end show
-- Members tune in, stay in background, see show title + notes
-- Sideline **text** chat with a kill switch for the host
-- “We’re live” notify
-- Members-only gate
-- Keep recording 7 days
-- Club colours / station name / now-on-air
-- USB mixer as a first-class input; published **recommended BOM** (even if we do not hold stock yet)
+- Club creates a casting account; callers Go live from the kit
+- Listeners download, **tap that club**, hear the show
+- “We’re live” to people who saved the club
+- USB mixer as the studio input; published **kit BOM** (3 mics, 3 cans, P4)
 
 ### Explicitly not MVP
 
@@ -449,7 +459,7 @@ These are the ones that change the build if answered differently. Please treat t
 - Monetised ads
 - Custom Clubcast-manufactured mixer / Bluetooth DSP
 - Multi-camera, 16-channel desks, ISOs
-- League-wide discovery / public radio guide
+- League-wide social feed / influencer profiles
 - Fantasy, tipping, betting
 - Auto score from a stats feed (tempting; couple it later)
 
@@ -545,6 +555,6 @@ Reply in this shape and the next build (or the next spec pass) can be accurate:
 5. Must it work in the car with the screen off on day one?  
 6. Who bills: club, association, or existing SaaS seat?  
 7. Kit from day one, or phone-mic software first then the bag?  
-8. Rough kit budget the club would actually vote yes on ($500 / $1,000 / $2,000)?  
+8. Kit retail including 3 cans: **~$650–800** to the club, or league-owned shared bags.  
 
 Until those are answered, Clubcast should stay in blueprint — not in feature sprawl, and not in a custom Bluetooth mixer.
