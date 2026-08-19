@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Size guide — XIX</title>
+    <meta
+      name="description"
+      content="XIX football boot size chart. Convert UK, EU and US sizes. Measure your foot length in millimetres."
+    />
+    <link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Anton&family=Manrope:wght@400;500;700&family=Syne:wght@600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="css/styles.css" />
+  </head>
+  <body>
+    <header class="header">
+      <div class="wrap header-inner">
+        <a class="brand" href="index.html">XI<span>X</span></a>
+        <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="nav" aria-label="Menu">
+          <span></span>
+        </button>
+        <nav class="nav" id="nav">
+          <a href="index.html#boots">Boots</a>
+          <a href="size-guide.html" aria-current="page">Size</a>
+          <a href="index.html#story">Nineteen</a>
+          <a class="btn" href="index.html#waitlist">Join waitlist</a>
+        </nav>
+      </div>
+    </header>
+
+    <main>
+      <section class="page-hero">
+        <div class="wrap">
+          <p class="kicker">Fit</p>
+          <h1>SIZE GUIDE</h1>
+          <p class="lede">
+            Chart is the working map for Strike. Confirm against the sample last before the paid
+            drop. If you are between sizes, wait for the wear-test note rather than guessing.
+          </p>
+        </div>
+      </section>
+
+      <section>
+        <div class="wrap size-panel">
+          <div class="converter">
+            <p class="kicker">Converter</p>
+            <h2 style="font-family: Syne, sans-serif; margin: 8px 0 20px">UK as source of truth</h2>
+            <label for="uk">UK size</label>
+            <select id="uk">
+              <option value="6">6</option>
+              <option value="6.5">6.5</option>
+              <option value="7">7</option>
+              <option value="7.5">7.5</option>
+              <option value="8" selected>8</option>
+              <option value="8.5">8.5</option>
+              <option value="9">9</option>
+              <option value="9.5">9.5</option>
+              <option value="10">10</option>
+              <option value="10.5">10.5</option>
+              <option value="11">11</option>
+              <option value="11.5">11.5</option>
+              <option value="12">12</option>
+            </select>
+            <div class="result" id="converted">
+              <div>
+                <span>EU</span>
+                <b data-eu>42</b>
+              </div>
+              <div>
+                <span>US M</span>
+                <b data-us>9</b>
+              </div>
+              <div>
+                <span>Foot</span>
+                <b data-cm>26.0cm</b>
+              </div>
+            </div>
+            <p class="form-note">
+              Measure heel to longest toe on paper at night. Match millimetres, not the size in
+              your street trainers.
+            </p>
+          </div>
+          <div class="chart-wrap">
+            <table>
+              <thead>
+                <tr>
+                  <th>UK</th>
+                  <th>EU</th>
+                  <th>US M</th>
+                  <th>CM</th>
+                </tr>
+              </thead>
+              <tbody id="chart-body"></tbody>
+            </table>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <div class="wrap footer-inner">
+        <p>XIX · Nineteen · Independent football boots</p>
+        <nav>
+          <a href="index.html">Home</a>
+          <a href="privacy.html">Privacy</a>
+          <a href="terms.html">Terms</a>
+        </nav>
+      </div>
+    </footer>
+    <script src="js/app.js"></script>
+  </body>
+</html>
