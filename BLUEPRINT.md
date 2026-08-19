@@ -216,6 +216,46 @@ Three headphones is the product, not an accessory. Two callers + a player who ca
 
 Tape the mixer: **CALL 1 / CALL 2 / INTERVIEW**. Interview fader stays down until a player is on. They do not need a fourth person as producer.
 
+#### Example shopping list (AUD, inc GST)
+
+Street prices as of Aug 2026. Shop around; the P4 moves between about $269 and $309. **Phone not included.** Shipping extra.
+
+**Kit A — what we would actually sell a tight club (~$760)**
+
+| Qty | Item | Role | Unit | Line |
+| --- | --- | --- | --- | --- |
+| 1 | Zoom PodTrak P4 | Mixer / USB to phone / 4 headphone jacks | $289 | $289 |
+| 3 | Behringer XM8500 | Call 1, call 2, interview (clip in the box) | $45 | $135 |
+| 3 | Closed-back wired headphones, 3.5 mm (OneOdio-class / similar) | Two callers + player | $45 | $135 |
+| 3 | Economy XLR mic lead, 3 m | Mic → mixer | $20 | $60 |
+| 3 | Foam ball windshield (SM58/XM8500 fit) | Wind on the hill | $8 | $24 |
+| 3 | Cheap furry (“dead cat”) | Extra wind, especially interview | $12 | $36 |
+| 1 | USB-C to USB-C **data** cable, 1–2 m (Anker or similar — not charge-only) | Mixer → club phone | $25 | $25 |
+| 1 | 20,000 mAh USB-C power bank | Phone through Q4 | $50 | $50 |
+| 1 | AA batteries (P4 takes 2; pack of 8 alkaline or NiMH) | Mixer power | $12 | $12 |
+| 1 | Phone table clamp | Screen facing both callers | $15 | $15 |
+| 1 | Plastic toolbox / small hard case (Bunnings) | The bag | $40 | $40 |
+| 1 | Gaffer + label tape | CALL 1 / CALL 2 / INTERVIEW | $10 | $10 |
+| | **Kit A total** | | | **~$831** |
+| | Use sale P4 ($269) + skip furries (foam only) | | | **~$760** |
+
+P4 headphone jacks are 3.5 mm, so buy cans that are 3.5 mm (most include a screw-on 6.35 mm adapter — ignore the adapter).
+
+**Kit B — same desk, better cans (~$940)**
+
+Swap the three cheap headphones for **Audio-Technica ATH-M20x** at about $80 each (+$105). Closed, last longer, isolate the outer. Total **about $930–950**. Still no Shure, still no RØDECaster.
+
+**Not in the box (club already has, or skip)**
+
+| Item | Why skip |
+| --- | --- |
+| Phone | Use a USB-C iPhone 15+ or Android they already own |
+| Mic stands | Handheld is fine; add 2× cheap desk stands (~$25) later |
+| Lightning dongle | Do not make an old iPhone the club transmitter |
+| SD card | Optional backup in the P4; $15 if they want a local copy |
+
+**Do not add:** wireless mics, SM58s, a second phone, a RØDECaster, Bluetooth as the on-air path.
+
 Do **not** buy Shure on day one. Upgrade mics later if the station has listeners. Same mixer, same three headphone jacks.
 
 **3. Association / shared bag (~$650–800 once)**
