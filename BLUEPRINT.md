@@ -160,27 +160,71 @@ Tape over the jingle pads. Club songs are a licensing trap. Leave phantom power 
 
 **Do not lead with a RØDECaster Duo** for the hill. It sounds more SEN and talks to iPhones properly (MFi USB 2), but it wants **USB-C PD 9V/3A**, a touchscreen in sunlight, and a higher price. Keep it as the “rooms / grand final” upgrade, not the first bag.
 
-#### Bill of materials (two callers)
+#### Optimal devices when the club is broke
 
-Indicative street prices in AUD; confirm before anyone orders.
+Most clubs are cash-tight. Optimal does **not** mean SM58s and a RØDECaster. It means: spend once on the one box you cannot fake (a battery USB mixer with two headphone jacks), cheap-out everywhere listeners will not hear, and **do not buy a phone**.
 
-| Piece | Spec | Why |
+Ask the secretary before ordering anything. Many clubs already have dynamics in the PA cupboard from Friday bands, plus a USB-C Android in someone’s pocket. The real optimal kit is often **P4 + borrow the mics + existing phone**.
+
+**Where the money should go**
+
+| Spend | Pinch | Skip until it hurts |
 | --- | --- | --- |
-| Mixer | Zoom PodTrak P4 | Battery, 2× HP, USB to phone |
-| Mics | 2× Shure PGA58 or SM58 | Dynamic = wind and abuse; SM58 if the committee will spend |
-| Wind | Foam + cheap furry on each | The hill will destroy a naked capsule |
-| Cans | 2× closed-back (ATH-M20x / MDR-7506 class) | Isolation so they hear each other, not the outer |
-| Stands | 2× short desk stands + clips | Handheld only if someone is walking the fence |
-| XLR | 2× 3–5 m, coiled or taped down | Long leads are tripwires |
-| Phone cable | USB-C **data** cable (not charge-only) | This is the on-air path |
-| Lightning leftover | Apple Camera Adapter + extra power *only if* the club phone is Lightning | Official kit phone should be **USB-C** (iPhone 15+ or Android) so this dongle dies |
-| Power | 20,000 mAh bank; spare AAs | Phone dies in Q4 otherwise |
-| Clamp | Phone clamp on the table, screen facing both | They glance, they do not cradle it |
-| Case | Hard case, foam cut-outs, laminated card | The kit *is* the case |
+| Mixer that is battery + 2× headphones + USB class-compliant | Mic brand | Wireless, RØDECaster, extra phone |
+| Real USB **data** cable | Headphone brand | Condensers, phantom, jingle pads |
+| Foam / cheap furries | Stands (handheld works) | Custom foam case |
+| Power bank on the phone | Bunnings toolbox as the case | Lightning dongles if they already have USB-C |
 
-Ballpark: **~$1,000–1,400** with PGA58s, **~$1,400–1,900** with SM58s. That is a committee vote, not a consumer impulse buy.
+Street prices below are AUD, mid-2026, inc GST, round numbers.
 
-**Pocket / software test (not the sales kit):** one dynamic into the phone, no mixer. Use this internally. Do not demo SEN-in-a-bag this way.
+**Three rungs — pick one**
+
+**1. Prove it (~$120–200) — one voice**
+
+Use this if nobody has listened yet.
+
+- Club’s existing **USB-C phone**
+- One USB dynamic (**Samson Q2U** / **ATR2100x-USB** class, ~$120–180)
+- Foam windshield (~$10)
+- Power bank they already own
+
+No mixer. Second person shares the mic. Sounds like a call, not SEN. Fine for a parents’ trial. Do not sell this as the product.
+
+**2. The money-smart two-person desk (~$550–700) — this is the optimal SKU**
+
+This is the kit a tight committee can pass.
+
+| Piece | Buy | ~AUD |
+| --- | --- | --- |
+| Mixer | **Zoom PodTrak P4** | 270–310 |
+| Mics | **2× Behringer XM8500** (SM58-shaped dynamics) | 90 |
+| Cans | 2× closed-back budget (Superlux / OneOdio / sale ATH-M20x) | 60–140 |
+| XLR | 2× short 3 m leads | 30 |
+| Wind | Foam + $10 furry each | 30 |
+| Power | Spare AAs; power bank if they lack one | 0–40 |
+| Cable | USB-C **data** (not charge-only) | 15 |
+| Clamp + toolbox | Phone clamp, cheap hard case | 40–60 |
+| **Total** | Phone not included | **~$550–700** |
+
+Do **not** buy Shure on day one. On a phone speaker in a Camry, XM8500 vs PGA58 is not why members leave. They leave if the phone dies or the link is flaky. The P4 is already the cheap mixer that works on the hill; cheaper no-name USB mixers fail on battery, iOS, or a second headphone jack.
+
+Upgrade later, only if the station has listeners: swap the XM8500s for PGA58 (~$130 each) or SM58. Same cables, same mixer.
+
+**3. Association / shared bag (~$550–700 once)**
+
+If even $600 is a fight, **one kit per cluster of clubs**. The league owns it; Saturday roster like the defibrillator. That is often the real optimal for country leagues.
+
+**If they insist on spending ~$1,200+** — same P4, 2× PGA58 or SM58, ATH-M20x. Listeners will barely hear the upgrade. The committee will.
+
+**What we would not buy with club money**
+
+- RØDECaster Duo / Pro — PD power, more menus, more dollars
+- Zoom P2 as the desk — it wants **USB mics**, not XLR dynamics
+- Two USB mics straight into a phone — phones take **one** audio device
+- A new iPhone as part of the kit
+- Wireless mics
+- SM58s before anyone has tuned in
+- A Lightning-era phone as the official transmitter. Use whichever USB-C Android or iPhone 15+ the club already has
 
 #### How the table looks
 
