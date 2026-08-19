@@ -1,0 +1,17 @@
+{
+  "name": "Clubcast",
+  "short_name": "Clubcast",
+  "description": "Live radio for sporting clubs — broadcast from your phone.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#0B1020",
+  "theme_color": "#0B1020",
+  "icons": [
+    {
+      "src": "/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
