@@ -130,6 +130,120 @@ The kit is the demo that sits on a trestle table at a club expo. The app is the 
 
 **Open:** retail price band for the bag (e.g. ~$800 vs ~$2,000 AUD), and whether the first ten kits are gifted to beachhead clubs to learn support pain before we scale hardware.
 
+### Viable kit for two club members
+
+Two people, not an engineer. Sitting at a folding table or in the box. Cold hands. No wall power. They should be able to unpack, go live, and call the game without a group chat to a nephew who “knows audio.”
+
+**Yes: physical mixer, physical mics, physical cans, one USB cable to the phone.** That is the simple setup, not the hard one. Bluetooth on the *program* path is what makes Saturday fragile. The mixer is the SEN desk. The cable is how Clubcast hears that desk. After **Go live**, they should not touch the phone until the siren.
+
+#### Why the cable + mixer is easier than wireless-everything
+
+- Two voices need **two faders and two mute buttons** they can hit without looking. That is a mixer, not an iPhone Control Centre.
+- Callers must hear themselves **now**. Mixer headphone amps do that. Phone Bluetooth monitoring is late; people shout and clip.
+- iPhones are stingy USB hosts. A mixer that has **its own batteries** and a **separate USB data port** does not brown-out when you plug the phone in.
+- One labelled USB-C lead is a checklist item. Four Bluetooth pairings in a windy car park is a support business.
+
+Wireless mics can come later (into the mixer, not into the phone). Do not start there.
+
+#### Recommended SKU: “Club desk”
+
+Hero mixer: **Zoom PodTrak P4** (or equivalent class). It is the rare box that matches club life:
+
+- Runs on **AA batteries** (or a USB power bank on its *power* port)
+- **Two USB-C ports** — one data to the phone, one power. Phone is not trying to feed the mixer
+- Class-compliant USB → iPhone / Android with no driver
+- **Two (up to four) XLR mics** and **independent headphone volumes**
+- Optional SD card as a local backup if 4G dies mid-quarter
+- Small enough for a chilly bin; tactile enough that they never open a menu
+
+Tape over the jingle pads. Club songs are a licensing trap. Leave phantom power **off**.
+
+**Do not lead with a RØDECaster Duo** for the hill. It sounds more SEN and talks to iPhones properly (MFi USB 2), but it wants **USB-C PD 9V/3A**, a touchscreen in sunlight, and a higher price. Keep it as the “rooms / grand final” upgrade, not the first bag.
+
+#### Bill of materials (two callers)
+
+Indicative street prices in AUD; confirm before anyone orders.
+
+| Piece | Spec | Why |
+| --- | --- | --- |
+| Mixer | Zoom PodTrak P4 | Battery, 2× HP, USB to phone |
+| Mics | 2× Shure PGA58 or SM58 | Dynamic = wind and abuse; SM58 if the committee will spend |
+| Wind | Foam + cheap furry on each | The hill will destroy a naked capsule |
+| Cans | 2× closed-back (ATH-M20x / MDR-7506 class) | Isolation so they hear each other, not the outer |
+| Stands | 2× short desk stands + clips | Handheld only if someone is walking the fence |
+| XLR | 2× 3–5 m, coiled or taped down | Long leads are tripwires |
+| Phone cable | USB-C **data** cable (not charge-only) | This is the on-air path |
+| Lightning leftover | Apple Camera Adapter + extra power *only if* the club phone is Lightning | Official kit phone should be **USB-C** (iPhone 15+ or Android) so this dongle dies |
+| Power | 20,000 mAh bank; spare AAs | Phone dies in Q4 otherwise |
+| Clamp | Phone clamp on the table, screen facing both | They glance, they do not cradle it |
+| Case | Hard case, foam cut-outs, laminated card | The kit *is* the case |
+
+Ballpark: **~$1,000–1,400** with PGA58s, **~$1,400–1,900** with SM58s. That is a committee vote, not a consumer impulse buy.
+
+**Pocket / software test (not the sales kit):** one dynamic into the phone, no mixer. Use this internally. Do not demo SEN-in-a-bag this way.
+
+#### How the table looks
+
+Top-down, two club members, folding table or the bench in the box:
+
+```
+                         PLAYING FIELD
+                             ▲
+                             │
+        Caller A (play-by-play)     Caller B (colour)
+              mic 1                       mic 2
+              cans 1                      cans 2
+                 \                         /
+                  \     [ MIXER P4 ]      /
+                   \    ch1    ch2       /
+                    \     USB-C data    /
+                     \        │        /
+                      \   [ PHONE ]   /
+                       \  Clubcast    /
+                        \  ON AIR    /
+                         \    │     /
+                      [ power bank ]
+```
+
+Signal path (this is the whole system):
+
+```mermaid
+flowchart LR
+  m1[Dynamic mic A] --> mix[USB mixer]
+  m2[Dynamic mic B] --> mix
+  mix --> hp1[Cans A]
+  mix --> hp2[Cans B]
+  mix -->|"USB-C data"| phone[Club phone]
+  bank[Power bank] --> phone
+  aas[AA / USB power] --> mix
+  phone -->|"4G / Wi-Fi"| clubcast[Clubcast to members]
+  clubcast --> car[Member phone / car Bluetooth]
+```
+
+Members’ Bluetooth is **after** Clubcast. It never touches the desk.
+
+#### Match-day checklist (laminate this in the lid)
+
+1. Table up. Case open. **Phantom off.**
+2. Mic A → mixer 1, mic B → mixer 2. Cans into HP 1 and 2.
+3. Mixer on (batteries). Gains at the tape marks from last week.
+4. USB **data** cable mixer → club phone. Power bank into the phone.
+5. Open Clubcast. Input = **USB / headset** (the mixer), not the built-in mic.
+6. Count 1–2–3 in each mic. If it clips, turn that gain down on the mixer, not in the phone.
+7. **Go live.** Put the phone down. Call the game. Mute is the mixer button with your name on it.
+8. Siren → **End show.** Unplug. Same foam holes in the case.
+
+Two people: one can be talking while the other eyes the mixer meters. Neither is pairing anything.
+
+#### What we refuse to put in the first bag
+
+- Generic Bluetooth “podcast mixers” as the phone link
+- Condenser mics (wind, phantom, rain)
+- One headphone jack and a splitter (they will fight over volume)
+- A mixer that only runs from a wall wart
+- A Lightning-era iPhone as the *official* transmitter if we can issue a USB-C handset
+- Jingle pads loaded with the club song
+
 ---
 
 ## Core loop (MVP)
