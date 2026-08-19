@@ -43,13 +43,19 @@ describe("RoomManager", () => {
     expect(host.sent.some((item) => Buffer.isBuffer(item))).toBe(false);
   });
 
-  it("rejects a second host and rate-limits chat", () => {
+  it("lets a second host take the studio with the same PIN", () => {
     const rooms = new RoomManager(ClubStore.ephemeral());
     const host = new FakeClient("host-1", "Danny", "host", "docklands-rugby");
     const interloper = new FakeClient("host-2", "Tom", "host", "docklands-rugby");
     rooms.join(host);
+    rooms.startShow("host-1", "First take", "kickoff");
     const second = rooms.join(interloper);
-    expect(second.ok).toBe(false);
+    expect(second.ok).toBe(true);
+    expect(rooms.liveState("docklands-rugby").live).toBe(false);
+    const stolen = rooms.startShow("host-1", "Nope", "");
+    expect("error" in stolen).toBe(true);
+    const show = rooms.startShow("host-2", "Second take", "reset");
+    expect("error" in show).toBe(false);
 
     const listener = new FakeClient("ear-1", "Maya", "listener", "docklands-rugby");
     rooms.join(listener);

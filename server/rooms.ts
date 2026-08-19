@@ -74,7 +74,18 @@ export class RoomManager {
     const room = this.room(client.clubSlug);
     if (client.role === "host") {
       if (room.hostId && room.hostId !== client.id) {
-        return { ok: false, error: "Someone is already in the studio for this club." };
+        const previous = room.clients.get(room.hostId);
+        previous?.send(
+          JSON.stringify({
+            type: "error",
+            message: "Another presenter opened the studio.",
+          }),
+        );
+        if (previous) previous.role = "listener";
+        if (room.show) {
+          this.stopShow(room.slug, "Studio handed over.");
+        }
+        room.sampleRate = null;
       }
       room.hostId = client.id;
     }
