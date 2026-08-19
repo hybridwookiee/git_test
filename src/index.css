@@ -1,0 +1,57 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: dark;
+}
+
+html,
+body,
+#root {
+  min-height: 100%;
+}
+
+body {
+  margin: 0;
+  background:
+    radial-gradient(1200px 600px at 10% -10%, rgba(240, 180, 41, 0.08), transparent 50%),
+    radial-gradient(900px 500px at 100% 0%, rgba(255, 59, 48, 0.07), transparent 45%),
+    #0b1020;
+  color: #f4ede0;
+  font-family: Outfit, ui-sans-serif, system-ui, sans-serif;
+}
+
+::selection {
+  background: #f0b429;
+  color: #0b1020;
+}
+
+.display {
+  font-family: Teko, Impact, sans-serif;
+  letter-spacing: 0.02em;
+}
+
+.dial-ring {
+  background: conic-gradient(from 210deg, #2a3554, #f0b429 40%, #2a3554 70%, #ff3b30 85%, #2a3554);
+}
+
+.scanlines::after {
+  content: "";
+  pointer-events: none;
+  position: absolute;
+  inset: 0;
+  background: repeating-linear-gradient(
+    to bottom,
+    rgba(255, 255, 255, 0.03),
+    rgba(255, 255, 255, 0.03) 1px,
+    transparent 1px,
+    transparent 4px
+  );
+  mix-blend-mode: overlay;
+}
+
+.vu-bar {
+  transform-origin: bottom;
+  transition: transform 80ms linear, background-color 80ms linear;
+}
