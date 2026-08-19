@@ -1,0 +1,11 @@
+{
+  "fields": [
+    { "name": "email", "required": true },
+    { "name": "name", "required": false },
+    { "name": "country", "required": true },
+    { "name": "size_uk", "required": true },
+    { "name": "surface", "required": true, "values": ["FG", "AG", "SG", "TF", "IC", "not_sure"] },
+    { "name": "source", "required": false }
+  ],
+  "notes": "Netlify Forms posts these as-is. Map the same fields into Klaviyo when Shopify is live."
+}
