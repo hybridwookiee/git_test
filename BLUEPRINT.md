@@ -10,11 +10,17 @@ A phone prototype was built in this branch before this document existed. Treat t
 
 **Question:** What are we actually making?
 
-**Answer:** A club-owned live radio station. A sporting club puts a commentator, coach, or volunteer on a phone at the ground. Members listen in real time — in the car, on the couch, interstate, or standing on the opposite wing.
+**Answer:** A club-owned live radio station, sold as a **match-day kit + club frequency**.
 
-It is not a social network, not a podcast host first, and not a replacement for broadcast TV rights. It is **the club’s voice on match day**, owned by the club, aimed at people who already belong.
+A sporting club gets a small, semi-pro bag (mics, headphones, mixer) that plugs into a phone. Trusted callers sound like a footy wireless, not a speakerphone in the wind. Members listen in real time — in the car, on the couch, interstate, or standing on the opposite wing.
 
-**Working one-liner:** *Your club. Your call. Live from the sideline.*
+The inspiration is a SEN-style call brought down to everyday club members: two voices, headphones on, bounce-by-bounce, without a broadcast van.
+
+It is not a social network, not a podcast host first, and not a replacement for TV rights. It is **the club’s voice on match day**.
+
+**Working one-liner:** *SEN in a bag. Your club on the dial.*
+
+**What we sell:** hardware that makes the call sound like radio, plus software that makes the club a station. Neither half is enough on its own.
 
 ---
 
@@ -40,18 +46,100 @@ When a member cannot get to the ground, they still want the *feel* of being ther
 
 When a club has a volunteer who can talk, they want that voice to reach more than the twenty people within earshot of the hill.
 
-Clubcast wins if Saturday afternoon audio from Court 1 or the far wing is easier than Facebook Live, clearer than a group chat voice note, and more *club* than a commercial sports station.
+Clubcast wins if Saturday afternoon audio from Court 1 or the far wing is easier than Facebook Live, clearer than a group chat voice note, and closer to a SEN call than to a speakerphone.
+
+---
+
+## The kit: SEN in a bag
+
+**Question:** Boss wants to sell headphones, mics, and a mixer; the phone is the transmitter to club members. Is that the product?
+
+**Answer: yes — that is a stronger product than an app.** A SEN footy cast is theatre: two voices, cans on, a desk, a producer-ish ritual. Clubs cannot buy the van. They *can* buy a Pelican case and a station.
+
+Split Clubcast into two jobs or the business gets confused:
+
+| Job | What it is | If we skip it |
+| --- | --- | --- |
+| **Capture** | Mics + mixer + headphones at the ground | The app is Facebook Live with extra steps and worse wind |
+| **Distribute** | Phone as codec → members’ phones / car stereos | The kit is a Store DJ shopping list with no Saturday audience |
+
+The kit is how we steal the *feeling* of SEN. The app is how Nan in the car actually hears Q3.
+
+### Bluetooth — where it belongs
+
+Treat input and output as different problems. “Link everything with Bluetooth” sounds simple and will fail outdoors.
+
+| Path | Bluetooth? | What to do instead |
+| --- | --- | --- |
+| **Mics → mixer** | Optional, if they are *wireless mics* (Rode / similar 2.4 GHz), not phone Bluetooth | XLR or those mics’ own dongle into the mixer |
+| **Mixer → phone (the program / on-air feed)** | **No.** Phone Bluetooth is late, lossy, and drops when someone walks behind the scoreboard | **USB-C audio** (USB class-compliant mixer). iPhone needs a proper USB-C or Lightning interface path, not HFP “headset” mode |
+| **Presenter headphones** | Possible, not first | **Wired from the mixer’s headphone jack.** Callers must hear themselves and each other with near-zero delay. BT latency makes people shout and clip |
+| **Member listening in the car / AirPods** | **Yes. This is the Bluetooth that matters.** | Clubcast app (or PWA) → phone → car BT / headphones. That is how the SEN habit shows up on the drive home |
+
+So: **wireless where it is already solved (mics, listener’s car). Cabled where latency is the product (program feed and caller cans).**
+
+### Do not become a hardware factory in season one
+
+Selling “a set” can mean three very different companies:
+
+1. **Curated kit** — pick proven parts, Clubcast-brand the case and a setup card, sell as one SKU. Low inventory heroics.
+2. **White-label OEM** — our logo on a Chinese mixer/headset bundle. Fine once 20 clubs have proven the workflow.
+3. **Custom electronics** — our own mixer board. That is a different startup. Not this one.
+
+**Recommend: (1) now.** A Clubcast Match Day Kit is a bill of materials + in-app “kit connected” check + support number. Margin sits on the **season subscription**; the bag is how the secretary says yes. Hardware support will eat you if the first SKU is no-name Bluetooth mics that will not pair at quarter time.
+
+### What is actually in the bag
+
+Altitude: **simple / semi-pro**, not a broadcast truck and not a $40 desktop mic.
+
+**Club kit (the SKU the boss is picturing)**
+
+- 2 × dynamic handhelds (dynamics ignore wind better than condensers)
+- 2 × foam windshields + cheap furries for the hill
+- 2 × closed-back headphones
+- 1 × small **USB mixer** (2–4 channels, headphone outs, simple levels) — think RodeCaster Mini / Zoom PodTrak-class, not a 16-bus desk
+- Clamps or a tiny table stand so it sits on a chilly bin
+- USB-C cable + Lightning reality (dongle or USB-C iPhone)
+- Battery brick (the phone is the transmitter; it will die in Q4)
+- Laminated 4-photo setup card
+- Case that survives a wet boot
+
+**Pocket (prove the software)** — one dynamic mic into the phone, Clubcast app, no mixer. Use this for the first test calls. Do not lead the sales story with it.
+
+**Not in v1** — broadcast delay units, ISDN codecs, guest Bluetooth talkback, club-song music beds (licensing), a custom Clubcast-branded DSP mixer.
+
+Two mics is not a nice-to-have if we are selling the SEN feeling. **The kit exists so a club can do two-voice commentary.** The app must accept a single USB stereo/program feed from the mixer (the mixer sums the two mics). We do not need two phones for two callers.
+
+### How match day should feel
+
+1. Open the case on the hill / in the box.
+2. Two XLRs in, two cans on, phone docks on USB, levels at “unity” as marked.
+3. Open Clubcast → **Go live**. Members get “Magpie Radio is on air.”
+4. Mixer does radio things (his mic, her mic, a bit of crowd if they aim a third channel at the outer). Phone only transmits.
+5. Pack up at the siren. Same bag next week.
+
+If any step needs a producer who has used Pro Tools, the kit is too clever.
+
+### Commercial shape
+
+- **Kit:** once (or financed over a season). Sold to the club, not to every member.
+- **Clubcast:** seasonal subscription for the station, members, recording window, “we’re live” texts.
+- Optional: association buys twenty kits + twenty stations.
+
+The kit is the demo that sits on a trestle table at a club expo. The app is the thing that still bills in July.
+
+**Open:** retail price band for the bag (e.g. ~$800 vs ~$2,000 AUD), and whether the first ten kits are gifted to beachhead clubs to learn support pain before we scale hardware.
 
 ---
 
 ## Core loop (MVP)
 
 1. Club exists as a **station** (name, sport, colours, who may broadcast).
-2. A trusted person **goes live** from a phone mic.
-3. Members **tune in**, hear the call, see who is on air and a simple scoreline/notes field.
+2. Presenters set up the **kit** (or a single phone mic) and **go live**.
+3. Members **tune in**, including in the car over Bluetooth, and see who is on air plus a simple scoreline/notes field.
 4. Show **ends**; station returns to sign-off.
 
-Everything else (archive, talkback, ads, video, stats overlays) hangs off that loop. If that loop is not delightful on a windy oval with average 4G, the product is not real.
+Everything else hangs off that loop. If it is not delightful on a windy oval with average 4G, the product is not real.
 
 ---
 
@@ -93,7 +181,7 @@ A four-digit PIN is a demo lock. Production needs:
 - a small presenter roster
 - a way to revoke a phone that was stolen or a volunteer who left
 
-Co-commentators (two mics, one show) are **v1.5**, not v1. One voice on the air is enough for the first season.
+If we sell the kit, **two voices summed in the mixer is v1 of the hardware story.** The app still sees *one* program feed. Dual-phone co-comms is later; two mics into one USB mixer is the point.
 
 ### 5. Talkback / sideline chat?
 
@@ -153,11 +241,11 @@ A radio station nobody knows is on air is a tree falling in the forest. SMS or p
 
 ### 12. Money
 
-**Recommend: club subscription, not ads in v1.**
+**Recommend: kit (once) + club subscription (season), not ads in v1.**
 
-Ads require inventory, moderation (no gambling ads on a 14s stream), and sales. Charge the club a seasonal fee: station + N hours + N members. Optional: association deal (one bill, forty stations).
+Ads require inventory, moderation (no gambling ads on a 14s game), and sales. Charge the club a seasonal fee for the station; sell or bundle the match-day bag as the “we’re a real wireless now” purchase.
 
-**Open:** Price point, and whether recording storage is a paid tier.
+**Open:** Price band for the kit, whether the first clubs get kits at cost, and whether recording storage is a paid tier.
 
 ---
 
@@ -171,10 +259,12 @@ These are the ones that change the build if answered differently. Please treat t
 4. **Rights.** Are we only ever calling *the club’s own* amateur games, or could a club try to stream an NRL/AFL fixture from the stands? (The latter should be blocked in copy and, if possible, in policy.)
 5. **Music.** Is bumper music allowed? If yes, we need a “no unlicensed music” rule and a tiny bed of licensed/club stings. If no, voice-only is simpler legally.
 6. **Listener scale.** 30 parents, or 2,000 members on a grand final? Architecture for 30 (one host, WebSocket fan-out) is not architecture for 2,000 (HLS/media server, CDN).
-7. **Co-comms.** Two callers on one show in v1, or strictly one mic?
-8. **Offline / bad reception.** What is acceptable? 3-second glitch, or must it be FM-radio reliable?
-9. **Admin surface.** Does the secretary need a web dashboard (roster, past shows, pin/reset), or is “the caller’s phone” enough for season one?
-10. **Success metric.** What does a good Saturday look like? e.g. *50% of listed members tuned in for 20+ minutes of the seniors game.*
+7. **Kit vs app-first.** Do we sell the bag from day one, or prove Clubcast on phone mics and add the kit as the paid upgrade once three clubs have called a full match?
+8. **Co-comms.** Two dynamic mics into one USB mixer (recommended), or two separate phones?
+9. **iPhone vs Android at the ground.** Which phone is the official transmitter? USB audio is a solved path on both; Lightning-era iPhones are the support ticket.
+10. **Offline / bad reception.** What is acceptable? 3-second glitch, or must it be FM-radio reliable?
+11. **Admin surface.** Does the secretary need a web dashboard (roster, past shows, pin/reset), or is “the caller’s phone” enough for season one?
+12. **Success metric.** What does a good Saturday look like? e.g. *50% of listed members tuned in for 20+ minutes of the seniors game.*
 
 ---
 
@@ -184,13 +274,14 @@ These are the ones that change the build if answered differently. Please treat t
 
 - Create / join a club station
 - Presenter roster (or a stronger stand-in than a shared PIN)
-- Go live from phone, mute, end show
+- Go live from phone **or USB mixer program feed**, mute, end show
 - Members tune in, stay in background, see show title + notes
 - Sideline **text** chat with a kill switch for the host
 - “We’re live” notify
 - Members-only gate
 - Keep recording 7 days
 - Club colours / station name / now-on-air
+- USB mixer as a first-class input; published **recommended BOM** (even if we do not hold stock yet)
 
 ### Explicitly not MVP
 
@@ -198,14 +289,17 @@ These are the ones that change the build if answered differently. Please treat t
 - Open talkback
 - Music beds / AI commentary
 - Monetised ads
-- Multi-camera, mixing desk, ISOs
+- Custom Clubcast-manufactured mixer / Bluetooth DSP
+- Multi-camera, 16-channel desks, ISOs
 - League-wide discovery / public radio guide
 - Fantasy, tipping, betting
 - Auto score from a stats feed (tempting; couple it later)
 
 ### Soon after MVP
 
-- Co-commentator
+- Branded Clubcast Match Day Kit as a stocked SKU (curated BOM, case, setup card)
+- White-label OEM if the curated kit sells
+- Co-commentator on a second phone (only if the mixer path is not enough)
 - Stats overlay / score from an existing stats product
 - Season archive for members
 - Association roll-out (one admin, many stations)
@@ -246,6 +340,8 @@ Other non-negotiables for a real build:
 - TURN servers if using WebRTC
 - Record at the server, not only on the phone
 - Host dump / “end show” that actually stops distribution
+- USB audio input from a class-compliant mixer (the kit’s program feed)
+- Do not depend on Bluetooth for the on-air path into the phone
 
 ---
 
@@ -255,7 +351,8 @@ Other non-negotiables for a real build:
 - **Broadcast rights.** Do not let a user think they can call a televised fixture from their seat. Copy should say “your club’s games.”
 - **Music licensing.** APRA/AMCOS etc. Voice-only until we have a policy.
 - **Defamation / abuse.** Live commentary plus sideline chat. Host dump, report, retain logs for a short window.
-- **Safety at the ground.** Presenter looking at a phone, not the play. Big tactile controls, not a dense mixer.
+- **Safety at the ground.** Presenter looking at a phone, not the play. Levels live on the mixer; the phone is Go live / End. Wired cans so they are not chasing a Bluetooth pairing while play is on.
+- **Hardware support.** “It won’t pair” at 1:12pm Saturday will become the whole company if we ship generic BT. Pick boring, cable-first parts.
 - **Reliability.** A drop-out in Q4 is the whole product review. Need reconnect and a “we lost the hill, hang on” state.
 - **Spam stations.** If anyone can mint a station, you will get garbage. Club verification or invite-only at first.
 
@@ -289,5 +386,7 @@ Reply in this shape and the next build (or the next spec pass) can be accurate:
 4. Target listeners per game (30 / 300 / 3,000)  
 5. Must it work in the car with the screen off on day one?  
 6. Who bills: club, association, or existing SaaS seat?  
+7. Kit from day one, or phone-mic software first then the bag?  
+8. Rough kit budget the club would actually vote yes on ($500 / $1,000 / $2,000)?  
 
-Until those six are answered, Clubcast should stay in blueprint — not in feature sprawl.
+Until those are answered, Clubcast should stay in blueprint — not in feature sprawl, and not in a custom Bluetooth mixer.
